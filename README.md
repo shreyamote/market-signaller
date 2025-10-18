@@ -303,4 +303,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-⚡ **Ready to generate some alpha?** Start your financial signal system today!
+⚡ **Ready to generate some alpha?** Start your financial signal system today!!
